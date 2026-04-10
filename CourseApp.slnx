@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="15-ConsoleApp/15-ConsoleApp.csproj" />
+  <Project Path="DomainLayer/DomainLayer.csproj" />
+  <Project Path="RrepositoryLayer/RrepositoryLayer.csproj" />
+  <Project Path="ServiceLayer/ServiceLayer.csproj" />
+</Solution>

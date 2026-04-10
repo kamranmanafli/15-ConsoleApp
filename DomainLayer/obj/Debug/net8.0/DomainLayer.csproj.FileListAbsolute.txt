@@ -1,0 +1,11 @@
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\bin\Debug\net8.0\DomainLayer.deps.json
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\bin\Debug\net8.0\DomainLayer.dll
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\bin\Debug\net8.0\DomainLayer.pdb
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\DomainLayer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfoInputs.cache
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfo.cs
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\DomainLayer.csproj.CoreCompileInputs.cache
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\DomainLayer.dll
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\refint\DomainLayer.dll
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\DomainLayer.pdb
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\DomainLayer\obj\Debug\net8.0\ref\DomainLayer.dll
