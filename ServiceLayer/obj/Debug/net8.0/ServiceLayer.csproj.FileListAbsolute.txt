@@ -15,3 +15,4 @@ C:\Users\Asus\OneDrive\Masaüstü\CourseApp\ServiceLayer\obj\Debug\net8.0\Servic
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\ServiceLayer\obj\Debug\net8.0\refint\ServiceLayer.dll
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\ServiceLayer\obj\Debug\net8.0\ServiceLayer.pdb
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\ServiceLayer\obj\Debug\net8.0\ref\ServiceLayer.dll
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\ServiceLayer\obj\Debug\net8.0\ServiceLayer.sourcelink.json

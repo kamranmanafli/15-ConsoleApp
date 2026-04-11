@@ -1,4 +1,5 @@
-﻿using _15_ConsoleApp.Helpers;
+﻿using _15_ConsoleApp.Controllers;
+using _15_ConsoleApp.Helpers;
 using DomainLayer.Entities;
 using ServiceLayer.Services.Implementations;
 using System.Runtime.CompilerServices;
@@ -11,7 +12,7 @@ namespace ConsoleApp
 
         static void Main(string[] args)
         {
-            GroupService _groupService = new();
+            GroupController groupController = new();
 
 
             Helper.PrintConsole(ConsoleColor.Blue, "Select one option!");
@@ -19,7 +20,7 @@ namespace ConsoleApp
 
             while (true)
             {
-                string selectOption = Console.ReadLine();
+            selectOption: string selectOption = Console.ReadLine();
 
                 int selectNumber;
 
@@ -30,34 +31,17 @@ namespace ConsoleApp
                     switch (selectNumber)
                     {
                         case 1:
-                        selectOption: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Name");
-
-                            string groupName = Console.ReadLine();
-
-                        SeatCount: Helper.PrintConsole(ConsoleColor.Blue, "Add Group SeatCount");
-
-                            string groupSeatCount = Console.ReadLine();
-
-                            int seatCount;
-
-                            bool isSeatCount = int.TryParse(groupSeatCount, out seatCount);
-                            if (isSeatCount)
-                            {
-                                CourseGroup courseGroup = new CourseGroup { Name = groupName, Room = groupSeatCount };
-
-                                var result = _groupService.Create(courseGroup);
-
-                                Helper.PrintConsole(ConsoleColor.Green, $"Library Id : {courseGroup.Id}, Name : {courseGroup.Name}, Room : {courseGroup.Room}");
-                                goto selectOption;
-
-                            }
-                            else
-                            {
-                                Helper.PrintConsole(ConsoleColor.Red, "Add correct seat count type");
-                                goto SeatCount;
-                            }
-                            break;
+                            groupController.Create();
+                            goto selectOption;
+                        case 2:
+                            groupController.GetById();
+                            goto selectOption;
                     }
+                }
+                else
+                {
+                    Helper.PrintConsole(ConsoleColor.Red, "Add correct option type");
+                    goto selectOption;
                 }
             }
 

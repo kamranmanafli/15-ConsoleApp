@@ -10,7 +10,7 @@ namespace ServiceLayer.Services.Implementations
 
         public GroupService()
         {
-            _groupRepository = new GroupRepository();
+            _groupRepository = new GroupRepository(); 
         }
         public CourseGroup Create(CourseGroup courseGroup)
         {
@@ -30,7 +30,11 @@ namespace ServiceLayer.Services.Implementations
 
         public CourseGroup GetById(int id)
         {
-            throw new NotImplementedException();
+            CourseGroup courseGroup = _groupRepository.Get(l => l.Id == id);
+
+            if (courseGroup is null) return null;
+
+            return courseGroup;
         }
 
         public CourseGroup Update(int id, CourseGroup courseGroup)

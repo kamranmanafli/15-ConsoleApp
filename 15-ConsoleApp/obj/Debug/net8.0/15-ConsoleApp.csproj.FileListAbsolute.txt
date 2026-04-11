@@ -20,3 +20,4 @@ C:\Users\Asus\OneDrive\Masaüstü\CourseApp\15-ConsoleApp\bin\Debug\net8.0\Domai
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\15-ConsoleApp\bin\Debug\net8.0\RrepositoryLayer.pdb
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\15-ConsoleApp\obj\Debug\net8.0\15-ConsoleApp.csproj.AssemblyReference.cache
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\15-ConsoleApp\obj\Debug\net8.0\15-Conso.DEB27D4E.Up2Date
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\15-ConsoleApp\obj\Debug\net8.0\15-ConsoleApp.sourcelink.json

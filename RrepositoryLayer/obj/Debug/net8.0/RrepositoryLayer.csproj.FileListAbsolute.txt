@@ -13,3 +13,4 @@ C:\Users\Asus\OneDrive\Masaüstü\CourseApp\RrepositoryLayer\obj\Debug\net8.0\Rr
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\RrepositoryLayer\obj\Debug\net8.0\refint\RrepositoryLayer.dll
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\RrepositoryLayer\obj\Debug\net8.0\RrepositoryLayer.pdb
 C:\Users\Asus\OneDrive\Masaüstü\CourseApp\RrepositoryLayer\obj\Debug\net8.0\ref\RrepositoryLayer.dll
+C:\Users\Asus\OneDrive\Masaüstü\CourseApp\RrepositoryLayer\obj\Debug\net8.0\RrepositoryLayer.sourcelink.json

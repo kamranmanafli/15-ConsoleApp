@@ -28,7 +28,7 @@ namespace RrepositoryLayer.Repositories.Implementation
 
         public CourseGroup Get(Predicate<CourseGroup> predicate)
         {
-            throw new NotImplementedException();
+            return predicate != null ? AppDbContext<CourseGroup>.datas.Find(predicate) : null;
         }
 
         public List<CourseGroup> GetAll(Predicate<CourseGroup> predicate)
