@@ -10,7 +10,7 @@ namespace ServiceLayer.Services.Implementations
 
         public GroupService()
         {
-            _groupRepository = new GroupRepository(); 
+            _groupRepository = new GroupRepository();
         }
         public CourseGroup Create(CourseGroup courseGroup)
         {
@@ -25,7 +25,14 @@ namespace ServiceLayer.Services.Implementations
 
         public void Delete(int id)
         {
-            throw new NotImplementedException();
+            CourseGroup courseGroup = GetById(id);
+
+            _groupRepository.Delete(courseGroup);
+        }
+
+        public List<CourseGroup> GetAll()
+        {
+            return _groupRepository.GetAll();
         }
 
         public CourseGroup GetById(int id)
@@ -35,6 +42,11 @@ namespace ServiceLayer.Services.Implementations
             if (courseGroup is null) return null;
 
             return courseGroup;
+        }
+
+        public List<CourseGroup> Search(string name)
+        {
+            return _groupRepository.GetAll(l => l.Name.ToLower().Trim() == name.ToLower().Trim());
         }
 
         public CourseGroup Update(int id, CourseGroup courseGroup)

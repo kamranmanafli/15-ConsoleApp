@@ -13,6 +13,9 @@ namespace ServiceLayer.Services.Interfaces
         CourseGroup Create(CourseGroup courseGroup);
         CourseGroup Update(int id,CourseGroup courseGroup);
         void Delete(int id);
-        CourseGroup GetById(int id); 
+        CourseGroup GetById(int id);
+        
+        List<CourseGroup> GetAll();
+        List<CourseGroup> Search(string name);
     }
 }

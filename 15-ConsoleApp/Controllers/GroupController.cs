@@ -7,7 +7,7 @@ namespace _15_ConsoleApp.Controllers
     public class GroupController
     {
         GroupService _groupService = new();
-         
+
         public void Create()
         {
             Helper.PrintConsole(ConsoleColor.Blue, "Add Group Name");
@@ -47,18 +47,18 @@ namespace _15_ConsoleApp.Controllers
 
             bool isGroupId = int.TryParse(groupId, out id);
 
-            if(isGroupId)
+            if (isGroupId)
             {
                 CourseGroup courseGroup = _groupService.GetById(id);
 
-                if(courseGroup != null)
+                if (courseGroup != null)
                 {
                     Helper.PrintConsole(ConsoleColor.Green, $"Library Id : {courseGroup.Id}, Name : {courseGroup.Name}, Room : {courseGroup.Room}");
 
                 }
                 else
                 {
-                Helper.PrintConsole(ConsoleColor.Red, "Group not Found!");
+                    Helper.PrintConsole(ConsoleColor.Red, "Group not Found!");
                     goto GroupId;
                 }
             }
@@ -69,5 +69,88 @@ namespace _15_ConsoleApp.Controllers
             }
 
         }
+
+        public void GetAll()
+        {
+            List<CourseGroup> courseGroups = _groupService.GetAll();
+
+            if (courseGroups.Count != 0)
+            {
+                foreach (var courseGroup in courseGroups)
+                {
+                    Helper.PrintConsole(ConsoleColor.Green, $"Library Id : {courseGroup.Id}, Name : {courseGroup.Name}, Room : {courseGroup.Room}");
+
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Please Add Groups!");
+
+            }
+        }
+
+        public void Delete()
+        {
+        GroupId: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Id");
+
+            string groupId = Console.ReadLine();
+
+            int id;
+
+            bool isGroupId = int.TryParse(groupId, out id);
+
+            if (isGroupId)
+            { 
+                CourseGroup courseGroup = _groupService.GetById(id);
+
+                if (courseGroup != null)
+                {
+                    _groupService.Delete(id);
+                    Helper.PrintConsole(ConsoleColor.Green, $"{courseGroup.Name} deleted successfully!");
+                }
+                else
+                {
+                    Helper.PrintConsole(ConsoleColor.Red, "Group  not Found!");
+                    goto GroupId;
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Add Correct Group Id Type");
+
+            }
+        }
+
+        public void Search()
+        {
+            Helper.PrintConsole(ConsoleColor.Blue, "Add Group Search Text");
+
+            string searchGroupName = Console.ReadLine();
+
+            List<CourseGroup> courseGroups = _groupService.Search(searchGroupName);
+
+            if (courseGroups.Count != 0)
+            {
+                foreach (var courseGroup in courseGroups)
+                {
+                    Helper.PrintConsole(ConsoleColor.Green, $"Library Id : {courseGroup.Id}, Name : {courseGroup.Name}, Room : {courseGroup.Room}");
+
+                }
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Group not Found!");
+
+            }
+
+
+
+        }
+        public void Update()
+        {
+
+        }
     }
+
 }
+

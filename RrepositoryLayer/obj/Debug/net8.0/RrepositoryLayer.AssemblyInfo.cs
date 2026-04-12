@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RrepositoryLayer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f4d26ee48acb98e523e3aa215ab554996876bb1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63eb80b392a69822dc031fd380e1e38f5a8568cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("RrepositoryLayer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RrepositoryLayer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
