@@ -38,7 +38,12 @@ namespace RrepositoryLayer.Repositories.Implementation
 
         public void Update(CourseGroup data)
         {
-            throw new NotImplementedException();
+            CourseGroup dbGroup = Get(g => g.Id == data.Id);
+
+
+            dbGroup.Name = data.Name;
+
+            dbGroup.Room = data.Room;
         }
     }
 }

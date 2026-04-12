@@ -7,8 +7,8 @@
       "RelativeMoniker": "D:0:0:{C0B2203E-652B-FD7B-7DE1-2AAFC75D1E8C}|15-ConsoleApp\\15-ConsoleApp.csproj|solutionrelative:15-consoleapp\\controllers\\groupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E97FFDB7-4B9B-A9CE-F14D-44C1BF438DAB}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\asus\\onedrive\\masa\u00FCst\u00FC\\courseapp\\servicelayer\\services\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E97FFDB7-4B9B-A9CE-F14D-44C1BF438DAB}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E634B319-63F3-0BB1-C405-A0DD5EAE83ED}|DomainLayer\\DomainLayer.csproj|c:\\users\\asus\\onedrive\\masa\u00FCst\u00FC\\courseapp\\domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E634B319-63F3-0BB1-C405-A0DD5EAE83ED}|DomainLayer\\DomainLayer.csproj|solutionrelative:domainlayer\\entities\\coursegroup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C0A44D5E-0433-9E42-E8E1-C69F15D91B32}|RrepositoryLayer\\RrepositoryLayer.csproj|c:\\users\\asus\\onedrive\\masa\u00FCst\u00FC\\courseapp\\rrepositorylayer\\repositories\\implementation\\grouprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,6 +17,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{E97FFDB7-4B9B-A9CE-F14D-44C1BF438DAB}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\asus\\onedrive\\masa\u00FCst\u00FC\\courseapp\\servicelayer\\services\\implementations\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E97FFDB7-4B9B-A9CE-F14D-44C1BF438DAB}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\implementations\\groupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E97FFDB7-4B9B-A9CE-F14D-44C1BF438DAB}|ServiceLayer\\ServiceLayer.csproj|c:\\users\\asus\\onedrive\\masa\u00FCst\u00FC\\courseapp\\servicelayer\\services\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E97FFDB7-4B9B-A9CE-F14D-44C1BF438DAB}|ServiceLayer\\ServiceLayer.csproj|solutionrelative:servicelayer\\services\\interfaces\\igroupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C0B2203E-652B-FD7B-7DE1-2AAFC75D1E8C}|15-ConsoleApp\\15-ConsoleApp.csproj|c:\\users\\asus\\onedrive\\masa\u00FCst\u00FC\\courseapp\\15-consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,8 +34,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseGroup.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\DomainLayer\\Entities\\CourseGroup.cs",
+              "RelativeDocumentMoniker": "DomainLayer\\Entities\\CourseGroup.cs",
+              "ToolTip": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\DomainLayer\\Entities\\CourseGroup.cs",
+              "RelativeToolTip": "DomainLayer\\Entities\\CourseGroup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T20:33:57.009Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -40,20 +57,20 @@
               "RelativeDocumentMoniker": "15-ConsoleApp\\Controllers\\GroupController.cs",
               "ToolTip": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\15-ConsoleApp\\Controllers\\GroupController.cs",
               "RelativeToolTip": "15-ConsoleApp\\Controllers\\GroupController.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAHsAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBIAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-11T22:36:48.01Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\15-ConsoleApp\\Program.cs",
               "RelativeDocumentMoniker": "15-ConsoleApp\\Program.cs",
               "ToolTip": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\15-ConsoleApp\\Program.cs",
               "RelativeToolTip": "15-ConsoleApp\\Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAA0wBIAAACeAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwDQAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-10T07:55:42.282Z",
               "EditorCaption": ""
@@ -66,7 +83,7 @@
               "RelativeDocumentMoniker": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
               "ToolTip": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\ServiceLayer\\Services\\Implementations\\GroupService.cs",
               "RelativeToolTip": "ServiceLayer\\Services\\Implementations\\GroupService.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAUwDAAAABHAAAAAAAAAA==",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA0wDYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-10T06:39:21.006Z",
               "EditorCaption": ""
@@ -79,14 +96,14 @@
               "RelativeDocumentMoniker": "RrepositoryLayer\\Repositories\\Implementation\\GroupRepository.cs",
               "ToolTip": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\RrepositoryLayer\\Repositories\\Implementation\\GroupRepository.cs",
               "RelativeToolTip": "RrepositoryLayer\\Repositories\\Implementation\\GroupRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-10T07:40:26.809Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "IGroupService.cs",
               "DocumentMoniker": "C:\\Users\\Asus\\OneDrive\\Masa\u00FCst\u00FC\\CourseApp\\ServiceLayer\\Services\\Interfaces\\IGroupService.cs",
               "RelativeDocumentMoniker": "ServiceLayer\\Services\\Interfaces\\IGroupService.cs",

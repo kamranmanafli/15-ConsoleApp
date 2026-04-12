@@ -51,7 +51,15 @@ namespace ServiceLayer.Services.Implementations
 
         public CourseGroup Update(int id, CourseGroup courseGroup)
         {
-            throw new NotImplementedException();
+            CourseGroup dbGroup = GetById(id);
+
+            if (dbGroup is null) return null;
+
+            courseGroup.Id = id;
+
+            _groupRepository.Update(courseGroup);
+
+            return GetById(id);
         }
     }
 }

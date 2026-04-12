@@ -8,7 +8,7 @@ namespace _15_ConsoleApp.Controllers
     {
         GroupService _groupService = new();
 
-        public void Create()
+        public void GroupCreate()
         {
             Helper.PrintConsole(ConsoleColor.Blue, "Add Group Name");
 
@@ -27,7 +27,7 @@ namespace _15_ConsoleApp.Controllers
 
                 var result = _groupService.Create(courseGroup);
 
-                Helper.PrintConsole(ConsoleColor.Green, $"Library Id : {courseGroup.Id}, Name : {courseGroup.Name}, Room : {courseGroup.Room}");
+                Helper.PrintConsole(ConsoleColor.Green, $"Group Id : {courseGroup.Id}, Name : {courseGroup.Name}, Room : {courseGroup.Room}");
 
             }
             else
@@ -37,7 +37,7 @@ namespace _15_ConsoleApp.Controllers
             }
         }
 
-        public void GetById()
+        public void GetGroupById()
         {
         GroupId: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Id");
 
@@ -70,7 +70,7 @@ namespace _15_ConsoleApp.Controllers
 
         }
 
-        public void GetAll()
+        public void GetGroupAll()
         {
             List<CourseGroup> courseGroups = _groupService.GetAll();
 
@@ -89,7 +89,7 @@ namespace _15_ConsoleApp.Controllers
             }
         }
 
-        public void Delete()
+        public void DeleteGroup()
         {
         GroupId: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Id");
 
@@ -100,7 +100,7 @@ namespace _15_ConsoleApp.Controllers
             bool isGroupId = int.TryParse(groupId, out id);
 
             if (isGroupId)
-            { 
+            {
                 CourseGroup courseGroup = _groupService.GetById(id);
 
                 if (courseGroup != null)
@@ -121,7 +121,7 @@ namespace _15_ConsoleApp.Controllers
             }
         }
 
-        public void Search()
+        public void SearchGroupByName()
         {
             Helper.PrintConsole(ConsoleColor.Blue, "Add Group Search Text");
 
@@ -146,11 +146,90 @@ namespace _15_ConsoleApp.Controllers
 
 
         }
-        public void Update()
+        public void UpdateGroup()
         {
+        GroupId: Helper.PrintConsole(ConsoleColor.Blue, "Add Group Id");
+
+            string groupId = Console.ReadLine();
+
+            if (string.IsNullOrWhiteSpace(groupId))
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Update Operation Canceled!");
+                return;
+            }
+
+            int id;
+
+            bool isGroupId = int.TryParse(groupId, out id);
+
+            if (isGroupId)
+            {
+                var findGroup = _groupService.GetById(id);
+
+                if (findGroup != null)
+                {
+                    Helper.PrintConsole(ConsoleColor.Blue, $"Current Name : {findGroup.Name}. Add Group new Name");
+
+                    string groupNewName = Console.ReadLine();
+
+                    if (string.IsNullOrWhiteSpace(groupNewName))
+                    {
+                        groupNewName = findGroup.Name;
+                    }
+
+
+                SeatCount: Helper.PrintConsole(ConsoleColor.Blue, $"Current Room {findGroup.Room}. Add Group new Room");
+
+                    string groupNewRoom = Console.ReadLine();
+
+                    int room = findGroup.Room;
+
+                    if (!string.IsNullOrWhiteSpace(groupNewRoom))
+                    {
+                        bool isRoom = int.TryParse((groupNewRoom), out room);
+
+                        if (!isRoom)
+                        {
+                            Helper.PrintConsole(ConsoleColor.Red, "Add Correct Seat Count Type!");
+                            goto SeatCount;
+                        }
+                    }
+
+                    if (string.IsNullOrWhiteSpace(groupNewName))
+                    {
+                        groupNewName = findGroup.Name;
+                    }
+
+                    CourseGroup courseGroup = new CourseGroup { Name = groupNewName, Room = room };
+
+                    var updateGroup = _groupService.Update(id, courseGroup);
+
+                    if (updateGroup is null)
+                    {
+                        Helper.PrintConsole(ConsoleColor.Red, "Group not updated, please try again!");
+                        goto GroupId;
+                    }
+                    else
+                    {
+                        Helper.PrintConsole(ConsoleColor.Green, $"Group ID: {updateGroup.Id}. Group New Name : {updateGroup.Name}, Group Room {updateGroup.Room}. ");
+
+
+                    }
+                }
+                else
+                {
+                    Helper.PrintConsole(ConsoleColor.Red, "Group not Found!");
+                    goto GroupId;
+                }
+
+            }
+            else
+            {
+                Helper.PrintConsole(ConsoleColor.Red, "Add correct Group ID");
+                goto GroupId;
+            }
 
         }
     }
-
 }
 

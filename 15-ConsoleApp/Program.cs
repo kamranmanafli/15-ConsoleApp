@@ -31,22 +31,25 @@ namespace ConsoleApp
                     switch (selectNumber)
                     {
                         case 1:
-                            groupController.Create();
+                            groupController.GroupCreate();
                             goto selectOption;
                         case 2:
-                            groupController.GetById();
+                            groupController.GetGroupById();
                             goto selectOption;
                         case 3:
-                            groupController.GetAll();
+                            groupController.GetGroupAll();
                             goto selectOption;
                         case 4:
-                            groupController.Delete();
+                            groupController.DeleteGroup();
                             goto selectOption;
                         case 5:
-                            groupController.Update();
+                            groupController.UpdateGroup();
                             goto selectOption;
                         case 6:
-                            groupController.Search();
+                            groupController.SearchGroupByName();
+                            goto selectOption;
+                        case 7:
+                            groupController.CreateStudent();
                             goto selectOption;
                     }
                 }
