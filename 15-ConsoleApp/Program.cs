@@ -13,10 +13,11 @@ namespace ConsoleApp
         static void Main(string[] args)
         {
             GroupController groupController = new();
+            StudentController studentController = new();
 
 
             Helper.PrintConsole(ConsoleColor.Blue, "Select one option!");
-            Helper.PrintConsole(ConsoleColor.Yellow, "1 - Create Group, 2 - Get Group, 3 - GetAll Groups, 4 - Delete Group, 5 - Update Group, 6 - Search Group");
+            Helper.PrintConsole(ConsoleColor.Yellow, "1 - Create Group, 2 - Get Group, 3 - GetAll Groups, 4 - Delete Group, 5 - Update Group, 6 - Search Group, 7 - Create Student ");
 
             while (true)
             {
@@ -49,7 +50,7 @@ namespace ConsoleApp
                             groupController.SearchGroupByName();
                             goto selectOption;
                         case 7:
-                            groupController.CreateStudent();
+                            studentController.CreateStudent();
                             goto selectOption;
                     }
                 }

@@ -23,7 +23,7 @@ namespace _15_ConsoleApp.Controllers
             bool isSeatCount = int.TryParse(groupSeatCount, out seatCount);
             if (isSeatCount)
             {
-                CourseGroup courseGroup = new CourseGroup { Name = groupName, Room = groupSeatCount };
+                CourseGroup courseGroup = new CourseGroup { Name = groupName, Room = seatCount };
 
                 var result = _groupService.Create(courseGroup);
 
@@ -155,7 +155,7 @@ namespace _15_ConsoleApp.Controllers
             if (string.IsNullOrWhiteSpace(groupId))
             {
                 Helper.PrintConsole(ConsoleColor.Red, "Update Operation Canceled!");
-                return;
+                goto GroupId;
             }
 
             int id;
